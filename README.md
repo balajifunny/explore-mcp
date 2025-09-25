@@ -91,24 +91,6 @@ This will execute several example queries to demonstrate the tool calling capabi
 - **Input**: Text to analyze
 - **Example**: "How many characters are in 'Hello, world!'?"
 
-## Customization
-
-### Adding New Tools
-
-To add a new tool, create a new class in `tools.py` that inherits from `BaseTool`:
-
-```python
-class MyCustomTool(BaseTool):
-    name = "my_tool"
-    description = "Description of what this tool does"
-    args_schema: Type[BaseModel] = MyCustomInput
-
-    def _run(self, input_param: str) -> str:
-        # Tool implementation
-        return "Tool result"
-```
-
-Then add it to the `AVAILABLE_TOOLS` list in `tools.py`.
 
 ### Modifying the Model
 
